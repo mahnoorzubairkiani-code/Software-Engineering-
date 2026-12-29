@@ -21,3 +21,14 @@ Agile Model
 
 ## Project Documentation
 This repository contains the Software Engineering project documentation, including SRS, UML diagrams, RTM, and test cases.
+## Team Contributions
+
+### Momina Kayani
+- Worked on Non-Functional Requirements.
+- Prepared UML diagrams.
+- Contributed to project documentation.
+
+### Mahnoor Zubair
+- Worked on Requirements Elicitation.
+- Prepared Functional Requirements.
+- Managed project documentation.
